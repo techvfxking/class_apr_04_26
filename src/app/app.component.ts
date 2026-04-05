@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
+import { Title } from '@angular/platform-browser';
 
 @Component({
   selector: 'app-root',
@@ -7,5 +8,8 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.component.scss'
 })
 export class App {
-  protected readonly title = signal('class_apr_04_26');
+  constructor(private titleService: Title) {
+    this.titleService.setTitle("Basic Angular To-Do App");
+  }
+
 }

@@ -1,0 +1,26 @@
+:root {
+    --red: #FF6B6B;
+    --orange: #FFA07A;
+    --yellow: #FFD700;
+    --green: #81C784;
+    --blue: #64B5F6;
+    --indigo: #7986CB;
+    --violet: #BA68C8;
+
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-gradient: linear-gradient(135deg, #f0f8ff, #e6e6fa);
+    --completed-bg: #e0e0e0;
+    --completed-text: #888;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to the top */
+    min-height: 100vh;
+    background: var(--bg-gradient);
+    margin: 20px;
+    color: var(--text-dark);
+}
